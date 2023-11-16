@@ -9,7 +9,8 @@
 
 ##### Install dependencies
 ```bash
-brew install ab gnuplot -y
+brew install ab
+brew install gnuplot
 ```
 
 ##### Run tests
@@ -23,5 +24,7 @@ gnuplot
 gnuplot> set terminal dumb
 gnuplot> plot "out-int-2.csv" using 9 w l
 ```
+
+Thats All
 
 
